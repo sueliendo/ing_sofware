@@ -16,6 +16,6 @@
   "author": "Suleivi liendo",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.18.2"
+    "express": "^4.22.1"
   }
 }
